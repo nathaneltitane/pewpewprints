@@ -1,12 +1,12 @@
 /* no page scrollbar */
 
-html > ::-webkit-scrollbar {
+.page > ::-webkit-scrollbar {
 	display: none;
 }
 
 /* no body scrollbar */
 
-body > ::-webkit-scrollbar {
+.page-body > ::-webkit-scrollbar {
 	display: none;
 }
 

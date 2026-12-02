@@ -20,8 +20,8 @@ $( document ).on ( 'click', "[for='modal-quote']:not(.modal-close):not(.modal-ba
 		name = product.find ( '.product-name' ).text ( ).trim ( ).toUpperCase ( );
 	}
 
-	$( "#quote form input[name='part-id']" ).val ( id );
+	$( "#quote .modal-form .modal-input[name='part-id']" ).val ( id );
 
-	$( "#quote form input[name='part-name']" ).val ( name );
+	$( "#quote .modal-form .modal-input[name='part-name']" ).val ( name );
 
 } );

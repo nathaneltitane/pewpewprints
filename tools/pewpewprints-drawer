@@ -135,6 +135,10 @@ directory_modules="${PWD}"/modules
 
 date_version=$(date +"%m-%d-%Y")
 
+# model text line break
+
+text_break="<br class=\"product-break\">"
+
 # defaults ─────────────────────────────────────────────────────────────────────
 
 # functions ────────────────────────────────────────────────────────────────────
@@ -151,9 +155,9 @@ cat << 'MODEL-DRAWER-HEADER' -> "modules/drawer.html"
 
 			<!-- scripts -->
 
-			<script src="/javascript/year.js" type="text/javascript"></script>
+			<script class="script-year" src="/javascript/year.js" type="text/javascript"></script>
 
-			<script type="text/javascript">
+			<script class="script-notice" type="text/javascript">
 
 			// notice module loads
 
@@ -171,7 +175,7 @@ cat << 'MODEL-DRAWER-HEADER' -> "modules/drawer.html"
 
 			<!-- notice -->
 
-			<div id="notice">
+			<div id="notice" class="notice-holder">
 
 			</div>
 
@@ -225,6 +229,11 @@ do
 
 		text_compatibility=$(echo ${content_compatibility})
 
+		# line breaks get their class
+
+		text_compatibility="${text_compatibility//<\/br>/${text_break}}"
+		text_compatibility="${text_compatibility//<br>/${text_break}}"
+
 		content_category=$(cat "${directory_model%/*}"/title)
 
 		text_category=$(echo ${content_category})
@@ -252,6 +261,11 @@ do
 		content_attachment=$(cat "${directory_model}"/attachment)
 
 		text_attachment=$(echo ${content_attachment})
+
+		# line breaks get their class
+
+		text_attachment="${text_attachment//<\/br>/${text_break}}"
+		text_attachment="${text_attachment//<br>/${text_break}}"
 
 		content_weight=$(cat "${directory_model}"/weight)
 
@@ -302,7 +316,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -314,7 +328,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-2 text-right">
 
-							<a class="cursor-cell" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=${id_paypal}" target="_blank">
+							<a class="cursor-cell cart-link" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=${id_paypal}" target="_blank">
 
 								<label class="cart cursor-pointer text-bold">[ ADD TO CART ]</label>
 
@@ -324,7 +338,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -343,7 +357,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4">
 
-							<img src="/${directory_model}/renders/thumbnail/thumbnail.png">
+							<img class="product-image" src="/${directory_model}/renders/thumbnail/thumbnail.png">
 
 						</div>
 
@@ -361,7 +375,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -379,7 +393,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -421,7 +435,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -439,7 +453,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -490,9 +504,9 @@ cat << COPYRIGHT ->> "modules/drawer.html"
 
 						<div class="grid-4">
 
-							<a class="container copyright" href="https://nathaneltitane.com">
+							<a class="container copyright avatar-link" href="https://nathaneltitane.com">
 
-								<img src="/resources/avatar/avatar-bird.png">
+								<img class="avatar-image" src="/resources/avatar/avatar-bird.png">
 
 							</a>
 
@@ -512,7 +526,7 @@ cat << COPYRIGHT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
@@ -522,7 +536,7 @@ cat << COPYRIGHT ->> "modules/drawer.html"
 
 						</div>
 
-						<div class="grid-4">
+						<div class="grid-4 authorship-paragraph">
 
 							[ VERSION // ${date_version} ]
 
@@ -536,13 +550,13 @@ cat << COPYRIGHT ->> "modules/drawer.html"
 
 						<div class="grid-4 section">
 
-							<hr>
+							<hr class="horizontal-rule">
 
 						</div>
 
-						<div class="grid-4">
+						<div class="grid-4 authorship-paragraph">
 
-							N Λ T H Λ N E L - <a href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - © <text id="year"></text>
+							N Λ T H Λ N E L - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - © <text id="year" class="authorship-year"></text>
 
 						</div>
 

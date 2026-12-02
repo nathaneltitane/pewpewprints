@@ -6,7 +6,7 @@
 
 /* page colors and spacing */
 
-body {
+.page-body {
 	background: #333333ff;
 	color: #888888ff;
 	margin: 0px 0px 0px 0px;

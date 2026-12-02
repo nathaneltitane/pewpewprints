@@ -1,6 +1,9 @@
 /* pictures fill their width */
 
-img {
+:where(
+	.product-image,
+	.avatar-image
+) {
 	height: auto;
 	width: 100%;
 }

@@ -1,6 +1,8 @@
 /* no canvas focus outline */
 
-canvas:focus {
+:where(
+	.viewer-canvas
+):focus {
 	outline: none;
 }
 

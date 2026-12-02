@@ -1,6 +1,12 @@
 /* link */
 
-a {
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+) {
 	color: #bbbbbbff;
 	display: block;
 	font-weight: normal;
@@ -12,17 +18,47 @@ a {
 
 /* link states */
 
-a:active,
-a:focus,
-a:link,
-a:visited {
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+):active,
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+):focus,
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+):link,
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+):visited {
 	text-decoration: none;
 	outline: none;
 }
 
 /* link hover */
 
-a:hover {
+:where(
+	.avatar-link,
+	.authorship-link,
+	.cart-link,
+	.footer-link,
+	.landing-link
+):hover {
 	color: #ffd140ff;
 	text-decoration: none;
 	outline: none;
@@ -30,13 +66,13 @@ a:hover {
 
 /* footer link */
 
-#footer a {
+.footer-link {
 	color: #333333ff;
 }
 
 /* footer link hover */
 
-#footer a:hover {
+.footer-link:hover {
 	color: #008066ff;
 	text-decoration: none;
 	outline: none;

@@ -1,6 +1,6 @@
 <!-- scripts -->
 
-<script src="/javascript/quote.js" type="text/javascript"></script>
+<script class="script-quote" src="/javascript/quote.js" type="text/javascript"></script>
 
 <input class="modal-state" id="modal-quote" type="checkbox"/>
 
@@ -14,7 +14,7 @@
 
 			<label class="modal-close cursor-pointer text-bold" for="modal-quote">[ X ]</label>
 
-			<form action="https://api.web3forms.com/submit" method="POST" id="form">
+			<form class="modal-form" action="https://api.web3forms.com/submit" method="POST" id="form">
 
 				<div class="section text-bold">
 
@@ -22,93 +22,93 @@
 
 				</div>
 
-				<input type="hidden" name="access_key" value="e6aeb229-ef10-41ea-8f45-bfdfa840d83d"/>
+				<input class="modal-field" type="hidden" name="access_key" value="e6aeb229-ef10-41ea-8f45-bfdfa840d83d"/>
 
-				<input type="hidden" name="subject" value="PEW! PEW! PRINTS + QUOTE REQUEST"/>
+				<input class="modal-field" type="hidden" name="subject" value="PEW! PEW! PRINTS + QUOTE REQUEST"/>
 
-				<input type="hidden" name="redirect" value="https://pewpewprints.com"/>
+				<input class="modal-field" type="hidden" name="redirect" value="https://pewpewprints.com"/>
 
-				<input type="checkbox" name="botcheck" id="" style="display:none;"/>
+				<input class="modal-trap" type="checkbox" name="botcheck" id="" style="display:none;"/>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="part-id" id="part-id" placeholder="PART ID" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="part-name" id="part-name" placeholder="PART NAME" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="number" name="quantity" id="quantity" min="1" max="4" placeholder="QUANTITY [ MIN. 1 / MAX. 4 ]" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 					<input type="text" name="first name" id="first-name" placeholder="FIRST NAME" required class="modal-input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="last name" id="last-name" placeholder="LAST NAME" required class="modal-input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="email" name="e-mail address" id="email" placeholder="ADDRESS@DOMAIN.COM" required class="modal-input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" name="phone number" id="phone" placeholder="+1 (234) 567-8901" required class="modal-input" autocomplete="off">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="address" name="address" autocomplete="address" placeholder="ADDRESS [ SHIPPING ]" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="unit" name="unit" autocomplete="unit" placeholder="UNIT / APPARTMENT" optional class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="city" name="city" autocomplete="city" placeholder="CITY" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="state" name="state" autocomplete="state" placeholder="STATE / PROVINCE" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="postal-code" name="postal-code" autocomplete="postal-code" placeholder="ZIP / POSTAL CODE" required class="modal-input">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<input type="text" id="country" name="country" autocomplete="country" placeholder="COUNTRY" required class="modal-input">
 
 				</div>
 
 
-				<div>
+				<div class="modal-row">
 
 					<textarea rows="5" name="message" id="message" placeholder="MESSAGE" required class="modal-message"></textarea>
 
@@ -116,11 +116,11 @@
 
 				<div class="section">
 
-					<hr>
+					<hr class="horizontal-rule">
 
 				</div>
 
-				<div>
+				<div class="modal-row">
 
 					<button type="submit" class="modal-button cursor-pointer text-bold">
 
