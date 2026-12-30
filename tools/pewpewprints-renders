@@ -149,7 +149,7 @@ render () {
 
 # requirements ─────────────────────────────────────────────────────────────────
 
-# models folder
+# models directory
 
 list+=(
 	/media/internal/Printer/models/pewpewprints
@@ -162,7 +162,7 @@ list_options_render=(
 	render
 )
 
-# every folder and view type
+# every directory and view type
 
 for directory in ${list[@]}
 do

@@ -164,11 +164,11 @@ frobulator.clear
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# models folder for the tools
+# models directory for the tools
 
 export directory="${directory}"
 
-# tools folder
+# tools directory
 
 directory_tools="${PWD}"/tools
 

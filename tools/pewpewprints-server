@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# site and server folders
+# site and server directories
 
 directory_content_local="${PWD}"/
 directory_server_local=/var/www/html/pewpewprints/
@@ -170,7 +170,7 @@ cat <<- 'FILE' >> /etc/hosts
 127.0.0.1       dev.pewpewprints.com
 FILE
 
-# server folder
+# server directory
 
 list_directories=(
 	/var/www/html/pewpewprints

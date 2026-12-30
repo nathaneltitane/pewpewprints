@@ -126,7 +126,7 @@ done
 
 # variables ────────────────────────────────────────────────────────────────────
 
-# models and output folders
+# models and output directories
 
 directory_models="${PWD}"/models
 directory_modules="${PWD}"/modules
@@ -219,7 +219,7 @@ do
 
 		name_render="${file_render%.*}"
 
-		# model folder
+		# model directory
 
 		directory_model="${path_render%/*/*}"
 
@@ -244,7 +244,7 @@ do
 
 		# hidden product name
 
-		name_folder_model="${directory_model##*/}"
+		name_directory_model="${directory_model##*/}"
 
 		content_title=$(cat "${directory_model}"/title)
 
@@ -471,7 +471,7 @@ cat << MODEL-CONTENT ->> "modules/drawer.html"
 
 						<div class="hide product-name grid-4 text-right">
 
-							${name_folder_model}
+							${name_directory_model}
 
 						</div>
 
